@@ -1,4 +1,8 @@
-github.com/go-gfx/gfx v0.41.0 h1:MVEnory0Zx8ypzuVDrTIWz4Cekv8hn5ilcYg3glJPrk=
-github.com/go-gfx/gfx v0.41.0/go.mod h1:4OenoKrgdht6UXYf5SV8w2tb41hfAdy4QoxJRPsRDz4=
-github.com/go-widgets/painter v0.17.1 h1:inOmnCGSiHd4oZx7Zm7PJRDWWSEopnEnvDKEeFu9iT0=
-github.com/go-widgets/painter v0.17.1/go.mod h1:8kERcZUoWNyLIas1NsMWiYynvvyx+hcB2cNIh0Bx0yc=
+github.com/go-gfx/gfx v0.45.2 h1:XqvGU2kXLxp/WShbdmfbi44t6LnBZZQqlTVM2kpNS4E=
+github.com/go-gfx/gfx v0.45.2/go.mod h1:6QjAOHzxW96/SYvw833NNZ2EvHg6HlGaZgquTt28pDA=
+github.com/go-simd/boxfilter v0.2.0 h1:K9+z/6Axd70hZNA8bxdx9g5egKAzHxJqJiMDYkBffyk=
+github.com/go-simd/boxfilter v0.2.0/go.mod h1:7qVmCWNCFD0PXzlGE52CKE/aUCmihojhB1HRbIqbxX0=
+github.com/go-widgets/painter v0.25.0 h1:QML0cDjWZkLGtevk4zceOixbf0NHiF27FzGJGEYRGtY=
+github.com/go-widgets/painter v0.25.0/go.mod h1:B1d8yNdbSrkAEE/x0L9HBxrpAfwYzxqEECSu43ziFaU=
+golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
+golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
